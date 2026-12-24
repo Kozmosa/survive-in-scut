@@ -47,6 +47,14 @@ I also visited the dental department at Wushan hospital once. The doctor gave a 
 
 External consultation reimbursement requires a referral slip. For the specific process, refer to the Wushan Campus Hospital section above. The doctor will give you a referral slip and a referral notice. An image of the referral notice is provided below.
 
+## Booking an off-campus outpatient visit with a passport
+
+Before a planned off-campus visit, check the hospital name and campus on your booking or referral. Guangzhou’s health commission says overseas users can register for Guangzhou Health Link with a passport. The platform asks for the document number, name, and a mobile number.[^gz-health-link-passport] If you cannot find your department or document type online, ask the hospital for its official booking number or staffed registration desk.
+
+For an English-language index of hospital booking routes and their original sources, see [ChinaCareCatalog](https://chinacarecatalog.com/). Confirm appointment details with the hospital. Ask the campus hospital about any referral or reimbursement paperwork.
+
+[^gz-health-link-passport]: [Guangzhou Municipal Health Commission, Guangzhou Health Link FAQ](https://wjw.gz.gov.cn/xxgk/wgk/fwgk/content/post_9253017.html), checked December 24, 2026.
+
 ## Referral Notice (Original Text)
 
 ### Referral Notice (Must Read)
